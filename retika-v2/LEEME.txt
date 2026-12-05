@@ -1,6 +1,0 @@
-RETIKA STUDIOS — V2
-Abre index.html directamente en tu navegador o abre esta carpeta en VS Code y usa Live Server (opcional). No requiere instalación ni servidor.
-index.html: contenido y estructura. styles.css: diseño y adaptación móvil. script.js: servicios, navegación y formulario. assets/: fotografías, logotipos y portadas.
-Los retratos, collage y portadas originales se copiaron sin recodificarlos. Los enlaces externos necesitan Internet. El formulario abre WhatsApp o correo con los datos, no realiza envíos automáticos ni guarda información.
-
-V2.1: animaciones suaves de aparicion al hacer scroll. Los ajustes estan al final de styles.css y script.js. Se respeta la preferencia de movimiento reducido.
